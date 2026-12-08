@@ -341,3 +341,5 @@ Proyecto académico desarrollado como solución de gestión para talleres mecán
 ## 📄 Licencia
 
 Proyecto desarrollado con fines académicos. No se ha especificado una licencia de distribución.
+
+
